@@ -1,2 +1,2 @@
 # eenheden123app
-eenheden app voor school #tuff
+eenheden app voor school om de eenheden te oefenen 
